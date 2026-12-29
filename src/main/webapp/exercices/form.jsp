@@ -8,8 +8,8 @@
 <body>
 <h1>Infos</h1>
 <form action="resultatform.jsp" method="post">
-    Nom: <input name="nom" required><br>
-    Âge: <input type="number" name="age" required><br>
+    Nom: <input name="nom" required><br> <br>
+    Age: <input type="number" name="age" required><br>
     <button>Envoyer</button>
 </form>
 </body>
